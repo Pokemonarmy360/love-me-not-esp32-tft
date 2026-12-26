@@ -13,26 +13,18 @@
 
 ## Preview
 
-<table align="center">
-  <tr>
-    <th align="center">Muted Looping Preview (GIF)</th>
-    <th align="center">Real-Life Hardware Demo (with Music)</th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img width="320" height="240" alt="preview" src="https://github.com/user-attachments/assets/43da7ba9-d384-4b17-99f8-691a22c8da06" />
-    </td>
-    <td align="center" width="50%">
-      <!-- If GitHub strips this raw link, drag demo.mp4 directly here for GitHub's native Play/Pause player -->
-      <video src="https://raw.githubusercontent.com/Pokemonarmy360/love-me-not-esp32-tft/main/demo.mp4" controls preload="metadata" width="320"></video>
-      <br>
-      <a href="demo.mp4">▶ Open <code>demo.mp4</code> (with music)</a>
-    </td>
-  </tr>
-</table>
+### Muted Looping Preview (GIF)
 
 <p align="center">
-  <a href="reference_video.mp4">🎬 Source edit: <code>reference_video.mp4</code> (960×720, 4:3)</a>
+  <img width="320" height="240" alt="preview" src="https://github.com/user-attachments/assets/43da7ba9-d384-4b17-99f8-691a22c8da06" />
+</p>
+
+### Real-Life Hardware Demo (with Music)
+
+<!-- DRAG demo.mp4 ONTO THE BLANK LINE BELOW (keep a blank line above and below it!) -->
+
+<p align="center">
+  <a href="demo.mp4">▶ Download <code>demo.mp4</code></a> · <a href="reference_video.mp4">🎬 Source edit: <code>reference_video.mp4</code> (960×720, 4:3)</a>
 </p>
 
 ---
