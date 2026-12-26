@@ -24,7 +24,7 @@
     </td>
     <td align="center" width="50%">
       <!-- If GitHub strips this raw link, drag demo.mp4 directly here for GitHub's native Play/Pause player -->
-      <video src="https://raw.githubusercontent.com/Pokemonarmy360/love-me-not-esp32-tft/main/demo.mp4" controls preload="metadata" width="320"></video>
+      <video src="https://github.com/user-attachments/assets/16563062-2a05-4cb3-86e0-ad02d23daf63" controls preload="metadata" width="320"></video>
       <br>
       <a href="demo.mp4">▶ Open <code>demo.mp4</code> (with music)</a>
     </td>
