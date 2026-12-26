@@ -1,0 +1,12 @@
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Arduino build outputs
+build/
+*.bin
+*.elf
+*.map
