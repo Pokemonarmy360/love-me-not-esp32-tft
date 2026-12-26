@@ -32,15 +32,13 @@
 
 ### Source Reference Video
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <video src="https://github.com/user-attachments/assets/91f90212-f7a0-4330-b226-251974aee563" controls preload="metadata" width="480"></video>
-      <br>
-      <a href="reference_video.mp4">🎬 Open <code>reference_video.mp4</code> (960×720, 4:3)</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="reference_video.mp4">
+    <img src="PASTE_REF_POSTER_URL_HERE" alt="ref_poster.png — click to watch reference_video.mp4" width="480" />
+  </a>
+  <br>
+  <a href="reference_video.mp4">🎬 Open <code>reference_video.mp4</code> (960×720, 4:3)</a>
+</p>
 
 ---
 
