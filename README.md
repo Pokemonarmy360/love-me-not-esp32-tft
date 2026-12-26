@@ -20,7 +20,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img width="320" height="240" alt="preview" src="https://github.com/user-attachments/assets/43da7ba9-d384-4b17-99f8-691a22c8da06" />
+      <video src="https://github.com/user-attachments/assets/91f90212-f7a0-4330-b226-251974aee563" controls preload="metadata" width="320"></video>
     </td>
     <td align="center" width="50%">
       <!-- If GitHub strips this raw link, drag demo.mp4 directly here for GitHub's native Play/Pause player -->
