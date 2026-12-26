@@ -20,10 +20,9 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <video src="https://github.com/user-attachments/assets/91f90212-f7a0-4330-b226-251974aee563" controls preload="metadata" width="320"></video>
+      <img width="320" height="240" alt="preview" src="https://github.com/user-attachments/assets/43da7ba9-d384-4b17-99f8-691a22c8da06" />
     </td>
     <td align="center" width="50%">
-      <!-- If GitHub strips this raw link, drag demo.mp4 directly here for GitHub's native Play/Pause player -->
       <video src="https://github.com/user-attachments/assets/16563062-2a05-4cb3-86e0-ad02d23daf63" controls preload="metadata" width="320"></video>
       <br>
       <a href="demo.mp4">▶ Open <code>demo.mp4</code> (with music)</a>
@@ -31,8 +30,12 @@
   </tr>
 </table>
 
+### Source Reference Video
+
 <p align="center">
-  <a href="reference_video.mp4">🎬 Source edit: <code>reference_video.mp4</code> (960×720, 4:3)</a>
+  <video src="https://github.com/user-attachments/assets/91f90212-f7a0-4330-b226-251974aee563" controls preload="metadata" width="480"></video>
+  <br>
+  <a href="reference_video.mp4">🎬 Open <code>reference_video.mp4</code> (960×720, 4:3)</a>
 </p>
 
 ---
