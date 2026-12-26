@@ -1,5 +1,5 @@
 <p align="center">
-  <!-- DRAG banner.png HERE -->
+  <img width="1280" height="400" alt="banner" src="https://github.com/user-attachments/assets/fc66201e-8a27-471e-9161-87f29fca36c8" />
 </p>
 
 <h1 align="center">Love Me Not ("I Wish You Come Here") — ESP32 Color TFT</h1>
@@ -20,7 +20,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <!-- DRAG preview.gif HERE -->
+      <img width="320" height="240" alt="preview" src="https://github.com/user-attachments/assets/43da7ba9-d384-4b17-99f8-691a22c8da06" />
     </td>
     <td align="center" width="50%">
       <!-- If GitHub strips this raw link, drag demo.mp4 directly here for GitHub's native Play/Pause player -->
