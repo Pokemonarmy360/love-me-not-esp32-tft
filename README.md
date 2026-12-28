@@ -6,7 +6,7 @@
 
 <p align="center">
   The viral <em>Love Me Not</em> (Ravyn Lenae) / <em>"I Wish You Come Here"</em> animation — in <strong>full color</strong> on any <strong>ESP32 / ESP32-S3 / ESP32-C5</strong> + <strong>ILI9341 320×240 SPI TFT</strong>.<br>
-  <strong>320×240 @ 30 FPS</strong> · <strong>1.20 MB in flash</strong> · <strong>No SD card</strong> · <strong>Just wire and upload.</strong>
+  <strong>320×240 @ 30 FPS</strong> · <strong>1.20 MB in flash</strong> · <strong>No SD card</strong> · Built with <a href="https://pokemonarmy360.github.io/esp32-video2h/"><strong>ESP32 Video2H</strong></a> (<a href="https://github.com/Pokemonarmy360/esp32-video2h">repo</a>)
 </p>
 
 ---
@@ -41,6 +41,10 @@
     </td>
   </tr>
 </table>
+
+> [!TIP]
+> **Made with [ESP32 Video2H](https://pokemonarmy360.github.io/esp32-video2h/) ([GitHub repo](https://github.com/Pokemonarmy360/esp32-video2h))!**
+> This project's `video_data.h` was generated using the free, browser-based **ESP32 Video2H** web app — no installs, no Python, no FFmpeg, and zero uploads. Drop in any MP4 / WebM / MOV / GIF to convert your own clip for OLED, Color TFT, or E-Paper in seconds.
 
 ---
 
